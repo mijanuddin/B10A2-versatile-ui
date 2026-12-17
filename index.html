@@ -3,18 +3,544 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fitness</title>
+    <title>Fitness — Get Body in Shape & Stay Healthy</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/miama" rel="stylesheet">
 </head>
-<body>
-    <header>
+<body class="inter">
+    <!-- ==================== HEADER & HERO SECTION ==================== -->
+    <header class="header">
+        <div class="wrapper">
+            <nav class="header-nav">
+                <a href="#" class="header-logo">Fitness</a>
 
+                <!-- Pure CSS Mobile Menu Toggle -->
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <ul class="header-menu">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#habits" class="nav-link">Service</a></li>
+                    <li class="nav-item"><a href="#bmi" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="#team" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="hero-container">
+                <div class="header-content">
+                    <h1 class="header-title">
+                        Get body in <span id="shape" class="miama-text">shape</span> &amp; stay healthy
+                    </h1>
+                    <p class="description">
+                        A huge selection of health and fitness content, healthy recipes and transformation stories to help you get fit and stay fit!
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#run" class="btn-primary">Join Club Now!</a>
+                        <a href="#footer" class="btn-outline">Download App</a>
+                    </div>
+                </div>
+
+                <div class="header-img">
+                    <img src="./images/Images 2.png" alt="Fitness athlete holding dumbbells">
+
+                    <div class="stat-card header-workout">
+                        <div class="header-count">500+</div>
+                        <div class="count-description">Free Workout Videos</div>
+                    </div>
+
+                    <div class="stat-card header-stats">
+                        <div class="play-icon" aria-hidden="true">
+                            <svg width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13 8L1 15V1L13 8Z" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div class="stats-content">
+                            <div class="header-count">350+</div>
+                            <div class="count-description">Video tutorial</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
+
     <main>
+        <!-- ==================== CHANGE YOUR HABITS SECTION ==================== -->
+        <section id="habits" class="habits-section">
+            <div class="wrapper">
+                <div class="section-header centered">
+                    <h2 class="section-title">Change Your Habits</h2>
+                    <p class="description">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.
+                    </p>
+                </div>
 
+                <div class="habits-grid">
+                    <div class="habit-item">
+                        <div class="habit-img-wrap">
+                            <img src="./images/image 3.png" alt="Movement exercise">
+                        </div>
+                        <h3 class="habit-name">Movement</h3>
+                        <p class="habit-desc">We believe fitness should be accessible to everyone</p>
+                    </div>
+
+                    <div class="habit-item">
+                        <div class="habit-img-wrap">
+                            <img src="./images/image 2.png" alt="Time management for workouts">
+                        </div>
+                        <h3 class="habit-name">Time</h3>
+                        <p class="habit-desc">We believe fitness should be accessible to everyone</p>
+                    </div>
+
+                    <div class="habit-item">
+                        <div class="habit-img-wrap">
+                            <img src="./images/image 4.png" alt="Daily fitness practice">
+                        </div>
+                        <h3 class="habit-name">Practice</h3>
+                        <p class="habit-desc">We believe fitness should be accessible to everyone</p>
+                    </div>
+
+                    <div class="habit-item">
+                        <div class="habit-img-wrap">
+                            <img src="./images/image 5.png" alt="Weight loss training">
+                        </div>
+                        <h3 class="habit-name">Weight Loss</h3>
+                        <p class="habit-desc">We believe fitness should be accessible to everyone</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== RUN AN EXTRA MILE SECTION ==================== -->
+        <section id="run" class="run-section">
+            <div class="wrapper">
+                <div class="run-card">
+                    <div class="run-content">
+                        <h2 class="section-title">Run an Extra Mile Easily</h2>
+                        <p class="description">
+                            We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym. With hundreds of professional workouts.
+                        </p>
+                        <a href="#bmi" class="btn-primary run-btn">Join Now</a>
+                    </div>
+                    <div class="run-img">
+                        <img src="./images/run.jpg" alt="Runner jogging outdoors">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== TRAININGS AND EXERCISES SECTION ==================== -->
+        <section id="trainings" class="training-section">
+            <div class="wrapper">
+                <div class="section-header">
+                    <h2 class="section-title">Trainings and Exercises</h2>
+                    <p class="description">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.
+                    </p>
+                </div>
+
+                <div class="training-grid">
+                    <div class="training-row row-1">
+                        <div class="training-card card-1">
+                            <img src="./images/exercise1.jpg" alt="Stretching exercise">
+                            <div class="training-overlay overlay-cyan"></div>
+                            <p class="training-caption caption-bottom-left caption-dark">Lorem Ipsum</p>
+                        </div>
+
+                        <div class="training-card card-2">
+                            <img src="./images/exercise2.png" alt="Push-up workout">
+                            <div class="training-overlay overlay-red"></div>
+                            <p class="training-caption caption-top-left">Lorem Ipsum</p>
+                        </div>
+
+                        <div class="training-card card-3 hide-mobile">
+                            <img src="./images/exercise3.png" alt="Jump squat exercise">
+                            <div class="training-overlay overlay-dark"></div>
+                            <p class="training-caption caption-bottom-left">Leg Press: Works the quadriceps and glutes</p>
+                        </div>
+                    </div>
+
+                    <div class="training-row row-2">
+                        <div class="training-card card-4">
+                            <img src="./images/exercise4.png" alt="Cable strength training">
+                            <div class="training-overlay overlay-dark"></div>
+                            <p class="training-caption caption-top-right">Leg Press: Works the quadriceps and glutes</p>
+                        </div>
+
+                        <div class="training-card card-5">
+                            <img src="./images/exercise5.jpg" alt="Lunge exercise">
+                            <div class="training-overlay overlay-green"></div>
+                            <p class="training-caption caption-bottom-left">Leg Press: Works the quadriceps and glutes</p>
+                        </div>
+
+                        <div class="training-card card-6 hide-mobile">
+                            <img src="./images/exercise6.jpg" alt="Core crunch exercise">
+                            <div class="training-overlay overlay-blue"></div>
+                            <p class="training-caption caption-bottom-left">Leg Press: Works the quadriceps and glutes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BMI CALCULATOR SECTION ==================== -->
+        <section id="bmi" class="bmi-section">
+            <div class="wrapper">
+                <div class="bmi-header">
+                    <h2 class="section-title">BMI Calculator</h2>
+                    <p class="description">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bmi-band">
+                <div class="wrapper bmi-grid">
+                    <div class="bmi-chart">
+                        <h3 class="bmi-subtitle">BMI Calculator Chart</h3>
+                        <table class="bmi-table">
+                            <thead>
+                                <tr>
+                                    <th>BMI</th>
+                                    <th>Weight Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Below 18.5</td>
+                                    <td>Underweight</td>
+                                </tr>
+                                <tr>
+                                    <td>18.5 - 24.9</td>
+                                    <td>Healthy</td>
+                                </tr>
+                                <tr>
+                                    <td>25.0 - 29.9</td>
+                                    <td>Overweight</td>
+                                </tr>
+                                <tr>
+                                    <td>30.0 - and Above</td>
+                                    <td>Obese</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="bmi-calculator">
+                        <h3 class="bmi-subtitle">Calculate your BMI</h3>
+                        <p class="description">
+                            We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.
+                        </p>
+
+                        <form class="bmi-form" action="#" method="post">
+                            <div class="form-grid">
+                                <input type="number" name="height" placeholder="Height/cm" min="50" max="300">
+                                <input type="number" name="weight" placeholder="Weight/kg" min="10" max="500">
+                                <input type="number" name="age" placeholder="Age" min="5" max="120">
+                                <div class="select-wrap">
+                                    <select name="sex" aria-label="Sex">
+                                        <option value="" disabled selected>Sex</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                    </select>
+                                </div>
+                                <div class="select-wrap full-width">
+                                    <select name="activity" aria-label="Select an activity factor">
+                                        <option value="" disabled selected>Select an activity factor</option>
+                                        <option value="sedentary">Little or no exercise</option>
+                                        <option value="light">Light exercise (1–3 days/week)</option>
+                                        <option value="moderate">Moderate exercise (3–5 days/week)</option>
+                                        <option value="active">Hard exercise (6–7 days/week)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary bmi-btn">Calculate</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MEET OUR TEAM SECTION ==================== -->
+        <section id="team" class="team-section">
+            <div class="wrapper">
+                <div class="section-header centered">
+                    <h2 class="section-title">Meet Our Team</h2>
+                    <p class="description">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym.
+                    </p>
+                </div>
+
+                <div class="team-grid">
+                    <div class="team-card">
+                        <img src="./images/trainer1.png" alt="Jerome Bell — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Jerome Bell</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="./images/trainer2.png" alt="Cameron Williamson — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Cameron Williamson</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="./images/trainer3.png" alt="Darrell Steward — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Darrell Steward</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="./images/trainer4.png" alt="Dianne Russell — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Dianne Russell</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="./images/trainer5.png" alt="Cody Fisher — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Cody Fisher</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="./images/trainer6.png" alt="Theresa Webb — Trainer">
+                        <div class="team-info">
+                            <h3 class="trainer-name">Theresa Webb</h3>
+                            <p class="trainer-role">Trainer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== GLOBAL SUCCESS STORIES SECTION ==================== -->
+        <section id="success-stories" class="success-section">
+            <div class="wrapper">
+                <div class="section-header centered">
+                    <h2 class="section-title">Global Success Stories</h2>
+                    <p class="description">
+                        Thousands of people worldwide have achieved their body fitness goals through our online gym programs from the comfort of their homes.
+                    </p>
+                </div>
+
+                <!-- Overall Fitness Impact Counters -->
+                <div class="success-stats-grid">
+                    <div class="impact-card">
+                        <div class="impact-number">25,400+</div>
+                        <div class="impact-label">Members Achieved Fitness</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-number">45+</div>
+                        <div class="impact-label">Countries Worldwide</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-number">1.2M+</div>
+                        <div class="impact-label">Online Gym Sessions</div>
+                    </div>
+                    <div class="impact-card">
+                        <div class="impact-number">96%</div>
+                        <div class="impact-label">Goal Completion Rate</div>
+                    </div>
+                </div>
+
+                <!-- Countries Breakdown + Member Transformation Stories -->
+                <div class="success-main-grid">
+                    <!-- Left: Active Countries -->
+                    <div class="countries-panel">
+                        <h3 class="panel-title">Where Our Members Train</h3>
+                        <p class="panel-subtitle">
+                            Top countries joining our online gym workouts through this platform.
+                        </p>
+
+                        <div class="country-list">
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/banglades-flag.svg.webp" alt="Bangladesh flag" class="country-flag">
+                                        <span class="country-name">Bangladesh</span>
+                                    </div>
+                                    <span class="country-count">6,850+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/united_States-flag.png" alt="United States flag" class="country-flag">
+                                        <span class="country-name">United States</span>
+                                    </div>
+                                    <span class="country-count">5,420+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 74%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/united_kingdom-flag.svg" alt="United Kingdom flag" class="country-flag">
+                                        <span class="country-name">United Kingdom</span>
+                                    </div>
+                                    <span class="country-count">3,910+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 58%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/canada-flag.avif" alt="Canada flag" class="country-flag">
+                                        <span class="country-name">Canada</span>
+                                    </div>
+                                    <span class="country-count">3,180+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 48%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/australia-flag.svg.webp" alt="Australia flag" class="country-flag">
+                                        <span class="country-name">Australia</span>
+                                    </div>
+                                    <span class="country-count">2,640+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 40%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="country-item">
+                                <div class="country-top">
+                                    <div class="country-name-wrap">
+                                        <img src="./flag/germany-flag.svg.webp" alt="Germany flag" class="country-flag">
+                                        <span class="country-name">Germany</span>
+                                    </div>
+                                    <span class="country-count">1,980+ members</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill" style="width: 32%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Member Success Stories -->
+                    <div class="stories-panel">
+                        <article class="story-card">
+                            <div class="story-header">
+                                <div class="story-user">
+                                    <div class="story-avatar">TA</div>
+                                    <div>
+                                        <h4 class="story-name">Tanvir Ahmed</h4>
+                                        <p class="story-location"><img src="./flag/banglades-flag.svg.webp" alt="Bangladesh flag" class="story-flag"> Dhaka, Bangladesh</p>
+                                    </div>
+                                </div>
+                                <span class="story-badge">-14 kg • 4 Months</span>
+                            </div>
+                            <p class="story-quote">
+                                "Following the daily home workouts and BMI tracker helped me build consistency without ever needing a physical gym membership."
+                            </p>
+                        </article>
+
+                        <article class="story-card">
+                            <div class="story-header">
+                                <div class="story-user">
+                                    <div class="story-avatar">SJ</div>
+                                    <div>
+                                        <h4 class="story-name">Sarah Jenkins</h4>
+                                        <p class="story-location"><img src="./flag/united_kingdom-flag.svg" alt="United Kingdom flag" class="story-flag"> London, United Kingdom</p>
+                                    </div>
+                                </div>
+                                <span class="story-badge">120+ Workouts</span>
+                            </div>
+                            <p class="story-quote">
+                                "The structured video tutorials fit right into my busy schedule. My core strength and energy levels improved dramatically in just 12 weeks."
+                            </p>
+                        </article>
+
+                        <article class="story-card">
+                            <div class="story-header">
+                                <div class="story-user">
+                                    <div class="story-avatar">MR</div>
+                                    <div>
+                                        <h4 class="story-name">Marcus Rivera</h4>
+                                        <p class="story-location"><img src="./flag/canada-flag.avif" alt="Canada flag" class="story-flag"> Toronto, Canada</p>
+                                    </div>
+                                </div>
+                                <span class="story-badge">-11 kg • 3 Months</span>
+                            </div>
+                            <p class="story-quote">
+                                "Training online with clear habit goals and expert guidance kept me accountable from day one. Best fitness decision I ever made."
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer>
 
+    <!-- ==================== FOOTER SECTION ==================== -->
+    <footer id="footer" class="footer">
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Fitness</a>
+                    <p class="description">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym. With hundreds of professional workouts.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-heading">Get Started</h3>
+                    <ul>
+                        <li><a href="#habits">Service</a></li>
+                        <li><a href="#bmi">Contact Us</a></li>
+                        <li><a href="#run">Affiliate Program</a></li>
+                        <li><a href="#team">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-heading">Get Started</h3>
+                    <ul>
+                        <li><a href="#">Fitness</a></li>
+                        <li><a href="#trainings">Platform</a></li>
+                        <li><a href="#trainings">Workout Library</a></li>
+                        <li><a href="#success-stories">Success Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>All right reserved @Fitness 2024</p>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
